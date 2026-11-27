@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
+<g>
+	<g>
+		<defs>
+			<rect id="SVGID_1_" width="28" height="28"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="square" d="M22.166,2.029
+			H11.705c-0.292,0-0.541,0.212-0.589,0.499l-0.972,5.763h13.583l-0.971-5.763C22.707,2.241,22.459,2.029,22.166,2.029z"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="2.165" stroke-linecap="square" d="M7.902,17.798"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="square" d="M7.902,9.937
+			c0-0.908,0.737-1.646,1.646-1.646h14.775c0.909,0,1.646,0.737,1.646,1.646v7.861c0,0.331-0.268,0.598-0.598,0.598h-2.208
+			c-0.329,0-0.597-0.267-0.597-0.598v-1.61h-5.213"/>
+		
+			<circle clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="square" cx="21.995" cy="12.239" r="1.597"/>
+		<path clip-path="url(#SVGID_2_)" d="M9.099,9.802l0.006,1.518c2.025,0.001,3.929,0.79,5.359,2.225
+			c1.431,1.433,2.219,3.338,2.217,5.362c-0.004,4.18-3.405,7.578-7.582,7.578H9.093c-4.181-0.004-7.58-3.408-7.577-7.59
+			c0.003-4.179,3.405-7.575,7.583-7.575V9.802 M9.099,9.802c-5.022,0-9.095,4.069-9.099,9.092C-0.004,23.92,4.066,27.996,9.092,28
+			H9.1c5.021,0,9.094-4.069,9.098-9.093c0.005-5.025-4.066-9.102-9.091-9.105H9.099z"/>
+		<polyline clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" points="4.07,18.555 7.653,22.139 
+			14.127,15.664 		"/>
+	</g>
+</g>
+</svg>

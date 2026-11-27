@@ -1,0 +1,41 @@
+
+/* 4page */
+.ex_4_1{transition:all 1s ease 34.5s;transform:translateX(-180px);opacity:0; }
+.ex_4_1.slide{transform:translateX(0);opacity:1;}
+
+.ex_4_2{transition:all 1s ease 37s;transform:translateX(-180px);opacity:0; }
+.ex_4_2.slide{transform:translateX(0);opacity:1;}
+
+.ex_4_3{transition:all 1s ease 40s;transform:translateX(-180px);opacity:0;}
+.ex_4_3.slide{transform:translateX(0);opacity:1;}
+
+/* 7page */
+.ex_7_1{transition:all 1s ease 1s;transform:translateX(-180px);opacity:0;}
+.ex_7_1.slide{transform:translateX(0);opacity:1;}
+.ex_7_2{transition:all 1s ease 2s;transform:translateX(180px);opacity:0;}
+.ex_7_2.slide{transform:translateX(0);opacity:1;}
+
+/* 9page */
+.ex_9_1{transition:all 1s ease 1s;transform:translateX(-180px);opacity:0;}
+.ex_9_1.slide{transform:translateX(0);opacity:1;}
+.ex_9_2{transition:all 1s ease 2s;transform:translateX(180px);opacity:0;}
+.ex_9_2.slide{transform:translateX(0);opacity:1;}
+
+/* 10page */
+.ex_10_1{transition:all 1s ease 26s;transform:translateY(50px);opacity:0;}
+.ex_10_1.slide{transform:translateY(0);opacity:1;}
+.ex_10_2{transition:all 1s ease 27.5s;opacity:0;}
+.ex_10_2.slide{opacity:1;}
+
+/* 11page */
+.ex_11_1{transition:all 1s ease 24s;transform:scale(1.5);opacity:0;background:transparent;}
+.ex_11_1.showUp{opacity:1;transform:scale(1);}
+
+/* 12page */
+.ex_12_1{transition:all 1s ease 38s;transform:scale(1.5);opacity:0;background:transparent;}
+.ex_12_1.showUp{opacity:1;transform:scale(1);}
+
+/* 14page */
+.fail_think{"opacity":"0","pointer-events":"none"}
+
+/* 15page */

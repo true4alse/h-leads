@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
+<g>
+	<g>
+		<circle fill="none" stroke="#000000" stroke-width="1.5" cx="10.557" cy="8.007" r="2.247"/>
+		<path fill="none" stroke="#000000" stroke-width="1.5" d="M15.369,17.499v-2.816c0-1.287-1.025-2.339-2.311-2.374
+			c-1.667-0.044-3.334-0.044-5.001,0c-1.286,0.035-2.31,1.086-2.31,2.374v2.816"/>
+	</g>
+	<g>
+		<defs>
+			<rect id="SVGID_1_" width="28" height="28"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+		<circle clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" cx="10.581" cy="10.581" r="8.55"/>
+		
+			<line clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" x1="16.627" y1="16.628" x2="26.195" y2="26.197"/>
+	</g>
+</g>
+</svg>

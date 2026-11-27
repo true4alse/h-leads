@@ -1,0 +1,29 @@
+@font-face {
+    font-family: 'hyundai sans';
+    font-weight: 300;
+    src: local('HyundaiSansHead-Medium'), local('HyundaiSansHead-Medium'),
+    url(font/HyundaiSansHead-Medium.eot) format('eot'),
+    url(font/HyundaiSansHead-Medium.ttf) format('truetype'),
+    url(font/HyundaiSansHead-Medium.woff) format('woff'),
+    url(font/HyundaiSansHead-Medium.woff2) format('woff');
+}
+
+@font-face {
+    font-family: 'hyundai sans';
+    font-weight: 200;
+    src: local('HyundaiSansHead-Regular'), local('HyundaiSansHead-Regular'),
+    url(font/HyundaiSansHead-Regular.eot) format('eot'),
+    url(font/HyundaiSansHead-Regular.ttf) format('truetype'),
+    url(font/HyundaiSansHead-Regular.woff) format('woff'),
+    url(font/HyundaiSansHead-Regular.woff2) format('woff');
+}
+
+@font-face {
+    font-family: 'hyundai sans';
+    font-weight: normal;
+    src: local('HyundaiSansText-Regular'), local('HyundaiSansText-Regular'),
+    url(font/HyundaiSansText-Regular.eot) format('eot'),
+    url(font/HyundaiSansText-Regular.ttf) format('truetype'),
+    url(font/HyundaiSansText-Regular.woff) format('woff'),
+    url(font/HyundaiSansText-Regular.woff2) format('woff');
+}

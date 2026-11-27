@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
+<g>
+	<g>
+		<defs>
+			<rect id="SVGID_1_" width="28.002" height="28"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+	</g>
+	<g>
+		<defs>
+			<rect id="SVGID_3_" width="28.002" height="28"/>
+		</defs>
+		<clipPath id="SVGID_4_">
+			<use xlink:href="#SVGID_3_"  overflow="visible"/>
+		</clipPath>
+		<g clip-path="url(#SVGID_4_)">
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="1.5" d="M12.492,26.727v-3.855c0-0.755-0.601-1.373-1.356-1.395
+					c-1.068-0.029-2.139-0.029-3.207,0c-0.755,0.021-1.356,0.639-1.356,1.395v3.855"/>
+				<circle fill="none" stroke="#000000" stroke-width="1.5" cx="9.533" cy="18.19" r="1.383"/>
+			</g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="1.5" d="M21.429,26.727v-3.855c0-0.755-0.602-1.373-1.357-1.395
+					c-1.067-0.029-2.138-0.029-3.206,0c-0.756,0.021-1.355,0.639-1.355,1.395v3.855"/>
+				<circle fill="none" stroke="#000000" stroke-width="1.5" cx="18.468" cy="18.19" r="1.382"/>
+			</g>
+		</g>
+	</g>
+	<g>
+		<polyline fill="none" stroke="#000000" stroke-width="1.5" points="15.73,10.913 15.73,13.57 5.802,13.57 5.802,16.229 
+			3.15,13.57 2.063,13.57 2.063,5.272 11.642,5.272 		"/>
+	</g>
+	<line fill="none" stroke="#000000" stroke-width="1.5" x1="19.74" y1="6.135" x2="18.338" y2="6.135"/>
+	<g>
+		<polygon fill="none" stroke="#000000" stroke-width="1.5" points="12.155,10.352 21.647,10.352 21.647,13.01 24.3,10.352 
+			25.939,10.352 25.939,2.054 12.155,2.054 		"/>
+	</g>
+	<line fill="none" stroke="#000000" stroke-width="1.5" x1="22.653" y1="6.135" x2="21.253" y2="6.135"/>
+	<line fill="none" stroke="#000000" stroke-width="1.5" x1="16.826" y1="6.135" x2="15.425" y2="6.135"/>
+	<line fill="none" stroke="#000000" stroke-width="1.5" x1="9.702" y1="9.245" x2="8.3" y2="9.245"/>
+	<line fill="none" stroke="#000000" stroke-width="1.5" x1="6.788" y1="9.245" x2="5.386" y2="9.245"/>
+</g>
+</svg>

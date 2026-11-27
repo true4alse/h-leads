@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="28px" height="28px" viewBox="0 0 28 28" enable-background="new 0 0 28 28" xml:space="preserve">
+<g>
+	<g>
+		<defs>
+			<rect id="SVGID_1_" width="28" height="28"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M2.035,13.995L2.035,13.995V2.031h6.408
+			v0.723C8.443,7.369,6.008,11.643,2.035,13.995z"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M25.965,13.995L25.965,13.995V2.031h-6.408
+			v0.723C19.557,7.369,21.993,11.643,25.965,13.995z"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M2.025,22.136v-7.999l0.695,0.886
+			c0.941,1.199,1.568,2.615,1.822,4.118c0.084,0.502,0.126,1.01,0.126,1.518v1.478"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M25.965,22.136v-7.999l-0.695,0.886
+			c-0.941,1.199-1.568,2.615-1.821,4.118c-0.084,0.502-0.127,1.01-0.127,1.518v1.478"/>
+		
+			<line clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" x1="2.035" y1="2.031" x2="25.965" y2="2.031"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M17.379,26.729v-1.388
+			c0-0.862-0.687-1.567-1.548-1.591H15.83c-1.22-0.034-2.439-0.034-3.66,0c-0.861,0.023-1.549,0.729-1.549,1.591v1.388"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M15.578,20.078
+			c0-0.871-0.708-1.579-1.578-1.579s-1.578,0.708-1.578,1.579c0,0.869,0.708,1.576,1.578,1.576S15.578,20.947,15.578,20.078z"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M8.492,23.73
+			c-0.609,0-1.221,0.002-1.83,0.02c-0.862,0.023-1.549,0.729-1.549,1.591v1.388"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M10.07,20.078
+			c0-0.871-0.707-1.579-1.578-1.579c-0.87,0-1.578,0.708-1.578,1.579c0,0.869,0.708,1.576,1.578,1.576
+			C9.363,21.654,10.07,20.947,10.07,20.078z"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M22.887,26.729v-1.388
+			c0-0.862-0.687-1.567-1.548-1.591h-0.001c-0.609-0.018-1.219-0.02-1.83-0.02"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M21.086,20.078
+			c0-0.871-0.707-1.579-1.578-1.579c-0.87,0-1.578,0.708-1.578,1.579c0,0.869,0.708,1.576,1.578,1.576
+			C20.379,21.654,21.086,20.947,21.086,20.078z"/>
+	</g>
+</g>
+</svg>

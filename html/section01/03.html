@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<script>
+$(document).ready(function(){
+	
+	$(".go_sound").click(function(){
+		$(".sound_btn").css("display", "none");
+	});
+	
+	
+});
+	
+</script> 
+<body>
+	<section class="contents contents_sub01" ng-swipe-right="responsive.selectPage(2)" ng-swipe-left="responsive.selectPage(4)">
+		<h3>1. Why are KPIs important?</h3>
+		<p class="sub_txt">Sales Target Planning without KPI management</p>
+		<div class="top_cont" ng-click="testtest()">
+			<div class="c01">
+				<img src="../../resources/img/common/ch_02.png" alt="" />
+			</div>
+			<div class="ch_speak">
+				<p>Our target for February is to sell 25% more cars than in January.</p>
+			</div>
+		</div>
+		<div class="mid_cont">
+			<table class="cont_table cont_table10">
+				<caption>table cont</caption>
+				<colgroup>
+					<col style="width:15%" />
+					<col style="width:17%" />
+					<col style="width:17%" />
+					<col style="width:17%" />
+					<col style="width:17%" />
+					<col style="width:17%" />
+				</colgroup>
+				<thead>
+					<tr>
+						<th class="bdb_w bdr_w w01" rowspan="2">Performer</th>
+						<th class="bdb_w bdr_w" colspan="2">January Result</th>
+						<th class="bdb_w bdr_w w04" rowspan="2">%</th>
+						<th class="bdb_w bdr_none" colspan="2">February Plan</th>
+					</tr>
+					<tr>
+						<th class="bdb_w bdr_w w02">Target</th>
+						<th class="bdb_w bdr_w w03">Sales</th>
+						<th class="bdb_w bdr_w w05">Target</th>
+						<th class="bdb_w bdr_none w06">+ -</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<th class="bd_bottom annie annie01 bdr_none"><img src="../../resources/img/common/ch_name_01.png" alt="annie" /></th>
+						<td class="bd_bottom hybg01">6</td>
+						<td class="bd_bottom">7</td>
+						<td class="bd_bottom hybg01">117%</td>
+						<td class="bd_bottom">8</td>
+						<td class="bd_bottom hybg01 bdr_none">+14%</td>
+					</tr>
+					<tr>
+						<th class="bd_bottom bruce bruce01 bdr_none"><img src="../../resources/img/common/ch_name_02.png" alt="bruce" /></th>
+						<td class="bd_bottom hybg01">4</td>
+						<td class="bd_bottom">3</td>
+						<td class="bd_bottom hybg01">75%</td>
+						<td class="bd_bottom">4</td>
+						<td class="bd_bottom hybg01 bdr_none">+33%</td>
+					</tr>
+					<tr>
+						<th class="bd_bottom charlie charlie01 bdr_none"><img src="../../resources/img/common/ch_name_03.png" alt="charlie" /></th>
+						<td class="bd_bottom hybg01">3</td>
+						<td class="bd_bottom">2</td>
+						<td class="bd_bottom hybg01">67%</td>
+						<td class="bd_bottom">3</td>
+						<td class="bd_bottom hybg01 bdr_none">+50%</td>
+					</tr>
+					<tr>
+						<th class="bd_bottom last_tit bdr_none">Team Total</th>
+						<td class="bd_bottom hybg01">13</td>
+						<td class="bd_bottom">12</td>
+						<td class="bd_bottom hybg01">92%</td>
+						<td class="bd_bottom">15</td>
+						<td class="bd_bottom hybg01">+25%</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="top_cont">
+			<div class="c01">
+				<img src="../../resources/img/common/ch_01.png" alt="" />
+			</div>
+			<div class="ch_speak">
+				<p>By reflecting core KPIs in your plan, you will be able to establish a much more systematic sales plan than you have now.</p>
+			</div>
+		</div>
+		<div class="page_wrap">
+			<span class="">7</span>
+		</div>
+		<div class="move_arrow">
+			<a class="left_arrow" ng-click="responsive.selectPage(2)" href="#"><img src="../../resources/img/svg/left_page.svg" alt="" /></a>
+			<a class="right_arrow" ng-click="responsive.selectPage(4)" href="#"><img src="../../resources/img/svg/right_page.svg" alt="" /></a>
+		</div>
+	</section>
+</body>
+</html>

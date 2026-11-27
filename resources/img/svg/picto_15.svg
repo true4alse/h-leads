@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="27.996px" height="28px" viewBox="0 0 27.996 28" enable-background="new 0 0 27.996 28" xml:space="preserve">
+<g>
+	<g>
+		<defs>
+			<rect id="SVGID_1_" x="0.07" y="0.002" width="28" height="27.998"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+		<circle clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" cx="14" cy="21.146" r="1.903"/>
+		<path clip-path="url(#SVGID_2_)" d="M14,1.518c3.334,0,6.469,1.297,8.826,3.656c2.358,2.357,3.656,5.492,3.656,8.826
+			c0,3.335-1.298,6.47-3.656,8.828c-2.357,2.357-5.492,3.656-8.826,3.656c-3.335,0-6.47-1.299-8.827-3.656
+			C2.815,20.47,1.517,17.335,1.517,14c0-3.334,1.298-6.469,3.656-8.826C7.53,2.814,10.665,1.518,14,1.518 M14,0
+			C6.268,0,0,6.269,0,14c0,7.732,6.268,14,14,14c7.731,0,13.999-6.268,13.999-14C27.999,6.269,21.731,0,14,0"/>
+		<path clip-path="url(#SVGID_2_)" fill="none" stroke="#000000" stroke-width="1.5" d="M15.496,17.369
+			c0-4.098,4.255-3.175,4.255-7.341c0-2.521-2.06-5.051-5.751-5.051c-3.733,0-5.666,2.601-5.666,5.612h3.277
+			c0-0.93,0.485-2.388,2.389-2.388c1.697,0,2.356,1.014,2.356,1.889c0,2.287-4.146,1.996-4.146,7.278"/>
+	</g>
+</g>
+</svg>

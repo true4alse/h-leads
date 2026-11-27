@@ -1,0 +1,88 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<script>
+	$(document).ready(function() {
+		var quiz01_step= 0;
+		
+
+		$(".close_pop_btn").click(function(){
+			$(".alert_pop").removeClass("on");
+		});
+		
+		/*quiz*/
+		$(".answer_01 > li").click(function(){
+			var ans_index = $(".answer_01 > li").index(this); 
+			quiz01_step++;
+			//alert(quiz01_step);
+			if(ans_index == 2)
+				{
+					//alert("correct!!");
+					$(".answer_01 > li").eq(ans_index).addClass("select_ok");
+					$(".q_info").addClass("on");
+					
+				}
+			else{
+					//alert("think again!");
+					$(".answer_01 > li").eq(ans_index).addClass("select_fail");	
+					$(".alert_pop").addClass("on");
+					
+					if(quiz01_step >=2)
+					{
+						$(".alert_pop").removeClass("on");
+						$(".answer_01 > li").removeClass("select_fail");
+						$(".q_info").addClass("on");
+						$(".answer_01 > li").eq(2).addClass("select_ok");
+					}			
+				
+			}			
+		});
+	});
+</script>
+<script src="../../resources/js/page.js"></script>
+</head>
+<body>
+	<section class="contents contents_sub01 contents_sub02"  ng-swipe-right="responsive.selectPage(12)" ng-swipe-left="responsive.selectPage(14)">
+		<h3>Quiz</h3>
+		<p class="sub_txt">Choose the right answer</p>
+		<div class="quiz_wrap">
+			<p class="question_01"><span class="q_num"><b>01</b></span><span class="q_txt">Online or showroom visitors who provide contact information are identified as ______.</span></p>
+			<ol class="answer_01 answer_02">
+				<li><a href="#"><span class="answer01 ">A</span>Target group</a></li>
+				<li><a href="#"><span class="answer01 ">B</span>Traffic</a></li>
+				<li><a href="#"><span class="answer01 ">C</span>Leads</a></li>
+				<li><a href="#"><span class="answer01">D</span>Customer</a></li>
+			</ol>
+			<div class="q_info q_info01">
+				<dl>
+					<dt>Right answer</dt>
+					<dd>C. Leads</dd>
+				</dl>
+				<dl class="bottom_txt">
+					<dt>Commentary</dt>
+					<dd>Online or showroom visitors who provide contact information are identified as Leads.</dd>
+				</dl>
+			</div>
+		</div>
+		<div class="quiz_nav">
+			<ul>
+				<!-- <li class="prev_page"><a href="#"><img src="../../resources/img/svg/prev_quiz.svg" alt="" /></a></li> -->
+				<li class="quiz_page first_quiz now_page"><a href=""><span class="hide">1page</span></a></li>
+				<li class="quiz_page quiz_select"><a href="#"><span class="hide">2page</span></a></li>
+				<li class="quiz_page"><a href=""><span class="hide">3page</span></a></li>
+				<!-- <li class="next_page"><a href=""><img src="../../resources/img/svg/next_quiz.svg" alt="next page" /></a></li> -->
+			</ul>
+		</div>
+		<div class="alert_pop">
+			<div class="alert_txt">
+				<p><span></span>Think about it again.</p>
+				<a href="#" class="close_pop_btn">Close</a>
+			</div>
+		</div>
+		<div class="move_arrow">
+			<a class="left_arrow" ng-click="responsive.selectPage(12)" href="#"><img src="../../resources/img/svg/left_page.svg" alt="" /></a>
+			<a class="right_arrow" ng-click="responsive.selectPage(14)" href="#"><img src="../../resources/img/svg/right_page.svg" alt="" /></a>
+		</div>
+	</section>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE HTML>
+<html lang="ko" class="ng-scope" ng-app="myApp">
+<head>
+<title>H-LEADS</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" type="text/css"
+	href="../../resources/css/style.css" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=2.0,user-scalable=yes">
+<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=0, target-densitydpi=medium-dpi;" /> -->
+<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+<style>
+	body {
+		overflow-x: hidden;
+	}
+
+	.ngIncludeItem {
+		position: absolute;
+		top: 0px;
+		bottom: 0;
+		right: 0;
+		left: 0;
+		animation-duration: 0.30s;
+		animation-timing-function: ease-in-out;
+		-webkit-animation-duration: 0.30s;
+		-webkit-animation-timing-function: ease-in-out;
+	}
+
+	.page {
+		position: inherit;
+		top: 0;
+		right: inherit;
+		bottom: inherit;
+		left: inherit;
+	}
+	/* When the page enters, slide it from the right */
+	.ngIncludeItem.ng-enter {
+		animation-name: slideFromRight;
+		-webkit-animation-name: slideFromRight;
+	}
+	/* When the page enters and moveToLeft is true, slide it from the left(out of the user view) to the right (left corner) */
+	.ngIncludeItem.moveToLeft.ng-enter {
+		animation-name: slideFromLeft;
+		-webkit-animation-name: slideFromLeft;
+	}
+	/* When the page leaves, slide it to left(out of the user view) from the left corner,
+		in other words slide it from the left(out of the view) to the left corner but in reverse order */
+	.ngIncludeItem.ng-leave {
+		animation-name: slideFromLeft;
+		animation-direction: reverse;
+		-webkit-animation-name: slideFromLeft;
+		-webkit-animation-direction: reverse;
+	}
+	/* When the page leaves, slide it to the right(out of the user view) from the the left corner,
+		in other words, slide it from the right but in reverse order  */
+	.ngIncludeItem.moveToLeft.ng-leave {
+		animation-name: slideFromRight;
+		animation-direction: reverse;
+		-webkit-animation-name: slideFromRight;
+		-webkit-animation-direction: reverse;
+	}
+
+	@keyframes slideFromRight {
+		0% {
+			transform: translateX(100%);
+		}
+		
+		100% {
+			transform: translateX(0);
+		}
+	}
+
+	@keyframes slideFromLeft {
+		0% {
+			transform: translateX(-100%);
+		}
+		100% {
+			transform: translateX(0);
+		}
+	}
+
+	@-webkit-keyframes slideFromRight {
+		0% {
+			-webkit-transform: translateX(100%);
+		}
+		100% {
+			-webkit-transform: translateX(0);
+		}
+	}
+
+	@-webkit-keyframes slideFromLeft {
+		0% {
+			-webkit-transform: translateX(-100%);
+		}
+		100% {
+			-webkit-transform: translateX(0);
+		}
+	}
+
+	.nav-up {
+		top: -60px;
+		transition: 0.2s;
+	}
+</style>
+</head>
+<audio id="sound" preload="auto" autoplay controls style="position:absolute;opacity:0; z-index:2;" >
+		<source src="#" type="audio/mp3">
+	</audio>
+<body>
+<div class="align_wrap">
+	<header class="fc" id="nav">
+		<h1>
+			<a href="../"><img src="../../resources/img/svg/h_logo.svg" alt="Hyundai" /></a>
+		</h1> 
+		<nav class="normal_nav">
+			<h2>Download</h2>
+			<div class="hmenu_wrap">
+				<h3>Menu</h3>
+				<ul class="left_menu left_menu01 ">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../prologue/index.html">Intro</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../prologue/index.html?goPage=4"><span>1.</span>Learning Objective</a></dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="left_menu left_menu02">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../section01/index.html">Intro</a></dd>
+							<dd><a href="../section01/index.html?goPage=2">Precheck</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../section01/index.html?goPage=3"><span>1.</span>Why are KPIs important?</a></dd>
+							<dd><a href="../section01/index.html?goPage=4"><span>2.</span>What is the Sales Funnel Managemant?</a></dd>
+							<dd><a href="../section01/index.html?goPage=5"><span>3.</span>Measure your Team's performance with KPIs</a></dd>
+							<dd><a href="../section01/index.html?goPage=10"><span>4.</span>Set up Sales Objective with KPIs</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Wrap-up</dt>
+							<dd><a href="../section01/index.html?goPage=14">Quiz</a></dd>
+							<dd><a href="../section01/index.html?goPage=17">Key note</a></dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="left_menu left_menu03">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../section02/index.html">Intro</a></dd>
+							<dd><a href="../section02/index.html?goPage=2">Precheck</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../section02/index.html?goPage=3"><span>1.</span>Does your Coaching Work?</a></dd>
+							<dd><a href="../section02/index.html?goPage=4"><span>2.</span>Preparation for Coaching</a></dd>
+							<dd><a href="../section02/index.html?goPage=5"><span>3.</span>Coaching Principles</a></dd>
+							<dd><a href="../section02/index.html?goPage=12"><span>4.</span>Ask-Add Coaching Method</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Wrap-up</dt>
+							<dd><a href="../section02/index.html?goPage=17">Quiz</a></dd>
+							<dd><a href="../section02/index.html?goPage=19">Key note</a></dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="left_menu left_menu04">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../section03/index.html">Intro</a></dd>
+							<dd><a href="../section03/index.html?goPage=2">Precheck</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../section03/index.html?goPage=3"><span>1.</span>Right People on the Bus</a></dd>
+							<dd><a href="../section03/index.html?goPage=7"><span>2.</span>How to hire top sales professionals</a></dd>
+							<dd><a href="../section03/index.html?goPage=9"><span>3.</span>How to retain top sales professionals</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Wrap-up</dt>
+							<dd><a href="../section03/index.html?goPage=13">Quiz</a></dd>
+							<dd><a href="../section03/index.html?goPage=16">Key note</a></dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="left_menu left_menu05">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../section04/index.html">Intro</a></dd>
+							<dd><a href="../section04/index.html?goPage=2">Precheck</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../section04/index.html?goPage=3"><span>1.</span>Why should I learn Sales Lead?</a></dd>
+							<dd><a href="../section04/index.html?goPage=5"><span>2.</span>What it Sales Lead?</a></dd>
+							<dd><a href="../section04/index.html?goPage=6"><span>3.</span>How can I generate Sales lead more effectively?</a></dd>
+							<dd><a href="../section04/index.html?goPage=11"><span>4.</span>What can I do in my local market?</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dt>Wrap-up</dt>
+							<dd><a href="../section04/index.html?goPage=13">Quiz</a></dd>
+							<dd><a href="../section04/index.html?goPage=16">Key note</a></dd>
+						</dl>
+					</li>
+				</ul>
+				<ul class="left_menu left_menu06">
+					<li>
+						<dl>
+							<dt>Warm-up</dt>
+							<dd><a href="../epilogue/index.html">Intro</a></dd>
+						</dl>
+					</li>
+					<li class="num_list">
+						<dl>
+							<dt>Lesson</dt>
+							<dd><a href="../epilogue/index.html?goPage=2"><span>1.</span>Summary</a></dd>
+							<dd><a href="../epilogue/index.html?goPage=3"><span>2.</span>Outro</a></dd>
+						</dl>
+					</li>
+				</ul>
+				
+				<ul class="left_menu left_menu07 on">
+					<li>
+						<dl>
+							<dt style="border:0"><a href="../download/index.html">Sound</a></dt>
+						</dl>
+					</li>
+
+				</ul>				
+				
+				
+				
+				<ul class="right_menu">
+					<li>
+						<a class="rightm_01" href="#" style="cursor: pointer">Prologue</a>
+					</li>
+					<li>
+						<a class="rightm_02" href="#" style="cursor: pointer">Module 1</a>
+					</li>
+					<li>
+						<a class="rightm_03" href="#" style="cursor: pointer">Module 2</a>
+					</li>
+					<li>
+						<a class="rightm_04" href="#" style="cursor: pointer">Module 3</a>
+					</li>
+					<li>
+						<a class="rightm_05" href="#" style="cursor: pointer">Module 4</a>
+					</li>
+					<li>
+						<a class="rightm_06" href="#" style="cursor: pointer">Epilogue</a>
+					</li>
+					<li>
+						<a class="rightm_07 on" href="#" style="cursor: pointer">Download</a>
+					</li>
+				</ul>
+				<a href="#" class="close_menu"><span class="hide">close menu</span></a>
+			</div>
+			<div class="hbtn_wrap">
+				<a href="#" class="view_menu"><span class="hide">view menu</span></a>
+			</div>
+		</nav> 
+	</header> 
+<div class="ng-scope" ng-controller="tabsSwipeCtrl as responsive">
+	<div class="ngIncludeRelative">
+	<!-- ngInclude: responsive.ngIncludeSelected.url -->
+		<div class="ngIncludeItem ng-scope" ng-class="{'moveToLeft' : responsive.moveToLeft}" ng-include="responsive.ngIncludeSelected.url" onload="goPage()"></div>
+	</div>
+</div>
+<!-- <div class="sound_btn">
+	<dl>
+		<dt>The sound plays automatically.</dt>
+		<dd><a class="go_sound" href="#">OK</a></dd>
+	</dl>
+</div> -->
+<script type="text/javascript" src="../../resources/js/jquery-3.2.0.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/angularjs/1.3.9/angular.min.js"></script>
+<script src="../../resources/js/angular-translate.min.js"></script>
+<script type="text/javascript" src="../../resources/js/common.js"></script>    
+<script src="//ajax.googleapis.com/ajax/libs/angularjs/1.3.9/angular-touch.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/angularjs/1.3.9/angular-animate.min.js"></script> 
+<Script>
+var audio = document.getElementById("sound");
+
+window.onload=function(){
+	var tempUrl = location.href;
+	var flagtemp = tempUrl.indexOf("?");
+	if(flagtemp ==-1)
+		{
+			$(".sound_btn").addClass("on");
+		}
+	audio.play();
+}
+
+var selectedBlockId = ''; 
+var goFlag = true;
+var backKcp = true;
+
+function tabsSwipeCtrlFn($scope) {
+var responsive = this;
+responsive.ngIncludeTemplates = [
+			{ index: 0, name: 'dummy', url: 'dummy',sound:"e_0.mp3" }, 
+			{ index: 1, name: 'epilogue', url: '01.html',sound:"e_1.mp3" },
+			{ index: 2, name: 'epilogue', url: '02.html',sound:"e_2.mp3" },
+			{ index: 3, name: 'epilogue', url: '03.html',sound:"e_3.mp3" }
+			];
+responsive.selectPage = selectPage;
+
+responsive.ngIncludeSelected = responsive.ngIncludeTemplates[1];
+
+$scope.goMenu = function (menu, page){
+	goMenu(menu, page);
+} 
+
+$scope.goPage = function (){
+	if(Request("goPage") != '' && goFlag ){
+		responsive.selectPage(Request("goPage"));
+		goFlag = false; 
+	}
+	var refferer = parent.document.referrer;
+	var currentUrl = document.location.href;  
+	if(refferer.indexOf("menu_02") != -1 && currentUrl.indexOf("menu_02") == -1){ 
+		$(".back_ksp").addClass("on");
+	}else{
+		$(".back_ksp").removeClass("on"); 
+	} 
+	window.scrollTo(0,0);
+}
+
+function startingSound(){
+	$(".sound_btn .go_sound").click(function(){
+		$(".sound_btn").addClass("on");
+		var temp = location.href.split("?");
+		var page = temp[1].split("=");
+		responsive.selectPage(eval(page[1]));
+	});	
+}
+
+function selectPage(indexSelected , selectPage , selectMenu) {
+
+	if (responsive.ngIncludeTemplates[indexSelected].index > responsive.ngIncludeSelected.index) {
+		responsive.moveToLeft = false;
+	} else {
+		responsive.moveToLeft = true;
+	}
+		responsive.ngIncludeSelected = responsive.ngIncludeTemplates[indexSelected];
+
+		selectedBlockId = '';
+		if(selectPage){
+			selectedBlockId += selectPage;
+		}
+		if(selectMenu){
+			selectedBlockId += '_' + selectMenu;
+		}
+		
+		var audio = document.getElementById("sound");
+		$("#sound").attr("src",'../../resources/sound/'+responsive.ngIncludeSelected.sound);
+		audio.play();
+		
+		$(".back_ksp").removeClass("on");
+	}
+	$scope.finishLoading = function(){
+		if(selectedBlockId != ''){ 
+		angular.element('#'+selectedBlockId).addClass('on');
+		}
+	}
+	startingSound();	
+}
+
+var app = angular.module('myApp', ['ngAnimate', 'ngTouch'])
+.controller('tabsSwipeCtrl', tabsSwipeCtrlFn);
+</Script>
+</div>
+</body>
+</html>
